@@ -1,0 +1,7 @@
+{
+  "name": "Prime Hospital Indoor Store Management",
+  "description": "An advanced hospital store management system with inventory tracking, biomedical logs, electronic item maintenance, and complaint management.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
